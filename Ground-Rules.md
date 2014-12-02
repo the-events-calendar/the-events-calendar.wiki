@@ -65,6 +65,7 @@ If you ever find yourself duplicating a line of code, there’s probably somethi
 
 When developing Modern Tribe products, following the D.R.Y. rule also means: don’t write new code when there already exists functionality in PHP, WordPress, or elsewhere in the products suite, which does the same thing. Before writing a new function, please do your due diligence and check that the functionality you need doesn’t already exist somewhere else.
 
-[[Rule 4: Be sure to include clear and accurate comments.]]
+Occasionally a complex solution to a problem will be required, and when you realize that it’s not immediately clear what a block of your code is doing, you should add an extra line break above it, and enter a comment, for the benefit of your teammates who might encounter this block of code in the future. Keep in mind that it’ll only take you 30 seconds, but could save someone else 5 minutes or more. 
 
+Note that comments are usually added as a quick afterthought, and are therefore prone to containing typos. Please take a moment to double check your comments for spelling mistakes and clarity.
 
