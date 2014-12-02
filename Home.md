@@ -14,7 +14,7 @@ Existing code may not follow these guidelines, but new code is expected to. As y
 * [[Git Branches]]  
 * [[Preferred Constructs]]  
     * [[Guidelines for Classes]]  
-* [[Guidelines for Global Functions]]  
+    * [[Guidelines for Global Functions]]  
 * [[Hooks vs. Constants]]  
 * [[Miscellaneous]]  
     * [[JavaScript Coding Style]]  
