@@ -8,15 +8,9 @@ Existing code may not follow these guidelines, but new code is expected to. As y
 ### Table of Contents
 
 * [[Ground Rules]]  
-    * [[Rule 1: Make sure your code is written in such a way that another developer could look at it and know what it does without much effort.]]  
-    * [[Rule 2: Name your functions and variables plainly and descriptively.]]  
-    * [[Rule 3: D.R.Y. (Don’t Repeat Yourself).]]  
-    * [[Rule 4: Be sure to include clear and accurate comments.]]  
 * [[Code Style]]  
 * [[Function and Variable Naming]]  
 * [[File And Directory Naming]]  
-    * [[Directory Naming]]  
-    * [[File Naming]]  
 * [[Git Branches]]  
 * [[Preferred Constructs]]  
     * [[Guidelines for Classes]]  
