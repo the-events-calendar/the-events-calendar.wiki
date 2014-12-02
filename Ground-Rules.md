@@ -1,5 +1,7 @@
 While everyone has their own way of solving problems and writing algorithms, there are some basic guidelines we should all strive to follow. 
 
+### Rule 1: Make sure your code is written in such a way that another developer could look at it and know what it does without much effort. 
+
 This includes not making overly complex or nested loop structures and conditional statements -- remember to K.I.S.S. (Keep It Simple, Stupid!). 
 
 **Example: Nested Levels & Excess Comparisons**
@@ -49,6 +51,8 @@ Right:
 	$template = locate_template( $tribe_events_template );
 
 
+### Rule 2: Name your functions and variables plainly and descriptively.
+
 If you’re good at this, sometimes comments and confusion can both be avoided!
 
 **Ex. 3, Function & variable naming**
@@ -61,9 +65,13 @@ Right:
 
 `$days_between = tribe_calc_days_between( $start_date, $end_date ); // clearly named variables and function`
 
+### Rule 3: D.R.Y. (Don’t Repeat Yourself).
+
 If you ever find yourself duplicating a line of code, there’s probably something wrong. Go back and figure out how you can solve the problem without any duplicate code (i.e. create a function or a variable that you can reuse). 
 
 When developing Modern Tribe products, following the D.R.Y. rule also means: don’t write new code when there already exists functionality in PHP, WordPress, or elsewhere in the products suite, which does the same thing. Before writing a new function, please do your due diligence and check that the functionality you need doesn’t already exist somewhere else.
+
+### Rule 4: Be sure to include clear and accurate comments.
 
 Occasionally a complex solution to a problem will be required, and when you realize that it’s not immediately clear what a block of your code is doing, you should add an extra line break above it, and enter a comment, for the benefit of your teammates who might encounter this block of code in the future. Keep in mind that it’ll only take you 30 seconds, but could save someone else 5 minutes or more. 
 
