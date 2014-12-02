@@ -1,14 +1,14 @@
-Since we’re creating code that is distributed, has been downloaded over 1 million times (!) and will be installed alongside myriad themes and plugins, it’s very important that you prefix your global namespace definitions with `tribe_` -- so there’s far less chance another plugin’s or theme’s definitions will have the same name.
+Since we’re creating code that is distributed, has been downloaded over 1 million times, and will be installed alongside myriad themes and plugins, it’s very important that you prefix your global namespace definitions with `tribe_` -- so there’s far less chance another plugin’s or theme’s definitions will have the same name.
 
 **Example: Naming a Global Function**
 
-Wrong: 
+Wrong (not namespaced, uses camelCase): 
 
-	function get_event_start_time() {
+	function getEventStartTime() {
 		// do something
 	}
 
-Right:
+Right (prefixed with `tribe_`, uses underscores):
 
 	function tribe_get_event_start_time() {
 		// do something
@@ -16,7 +16,7 @@ Right:
 
 **Example: Naming a Class**
 
-Wrong:
+Wrong (not namespaced, uses CamelCase):
 
 	class DateUtilities {
 		// define some things
@@ -35,10 +35,10 @@ Classes should be namespaced with a hierarchy that is separated by double-unders
 
 Ensure html and css classes and IDs are also prefixed with `tribe-`:
 
-Wrong:
+Wrong (not namespaced, uses underscores):
 
-	<input type="text" class="text-field">
+	<input type="text" class="text_field">
 
-Right:
+Right (prefixed with `tribe_`, uses dashes):
 
 	<input type="text" class="tribe-text-field">
