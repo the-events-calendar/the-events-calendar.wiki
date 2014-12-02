@@ -15,6 +15,5 @@ Existing code may not follow these guidelines, but new code is expected to. As y
 * [[Guidelines for Classes]]  
 * [[Guidelines for Global Functions]]  
 * [[Hooks vs. Constants]]  
-* [[Miscellaneous]]  
-    * [[JavaScript Coding Style]]  
-    * [[How to deprecate]]
+* [[JavaScript Coding Style]]  
+* [[How to deprecate]]
