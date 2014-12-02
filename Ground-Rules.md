@@ -1,6 +1,53 @@
 While everyone has their own way of solving problems and writing algorithms, there are some basic guidelines we should all strive to follow. 
 
-[[Rule 1: Make sure your code is written in such a way that another developer could look at it and know what it does without much effort.]]
+This includes not making overly complex or nested loop structures and conditional statements -- remember to K.I.S.S. (Keep It Simple, Stupid!). 
+
+**Example: Nested Levels & Excess Comparisons**
+
+Wrong:
+
+	// too many nested levels and convoluted logic
+	if (  ! empty ( $date ) && ( $date > $date1 || $date < $date2 ) ) {
+		if ( $date > $date1 ) {
+			// do something
+		} else if ($date < $date2 ) {
+			// do something else
+		}
+	} else {
+		if ( empty ( $date) ) {
+		return false;
+	}
+}
+
+Right:
+
+	// this does the exact same thing!
+	if ( empty ( $date ) ) {
+		return false;
+	}
+
+	if ( $date > $date1 ) {
+		// do something
+	else if ( $date < $date 2 ) {
+		// do something else
+	}
+
+**Example: Sacrificing Readability for Being Clever**
+
+Wrong:
+
+	// believe it or not, this is all in one line:
+	$template = locate_template( tribe_get_option( 'tribeEventsTemplate', 'default' ) == 'default' ? 'page.php' : tribe_get_option( 'tribeEventsTemplate', 'default' ) );
+
+Right:
+
+	// this does the same thing.. a few extra lines, but it’s far more readable:
+	$tribe_events_template = tribe_get_option( 'tribeEventsTemplate', 'default' );
+	if ( $tribe_events_template == 'default' ) {
+		$tribe_events_template = 'page.php';
+	}
+	$template = locate_template( $tribe_events_template );
+
 
 [[Rule 2: Name your functions and variables plainly and descriptively.]]
 
