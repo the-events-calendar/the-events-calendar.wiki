@@ -1,6 +1,6 @@
 This includes not making overly complex or nested loop structures and conditional statements -- remember to K.I.S.S. (Keep It Simple, Stupid!). 
 
-**Ex. 1, Nested levels & excess comparisons**
+**Example: Nested Levels & Excess Comparisons**
 
 Wrong:
 
@@ -30,7 +30,7 @@ Right:
 		// do something else
 	}
 
-**Ex. 2, Sacrificing readability for being clever**
+**Example: Sacrificing Readability for Being Clever**
 
 Wrong:
 
