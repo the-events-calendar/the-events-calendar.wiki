@@ -1,1 +1,1 @@
-Welcome to the the-events-calendar wiki!
+[[Coding Guidelines]]
