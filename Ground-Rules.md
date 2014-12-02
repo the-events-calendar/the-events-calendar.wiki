@@ -30,7 +30,7 @@ Right:
 
 	if ( $date > $date1 ) {
 		// do something
-	else if ( $date < $date 2 ) {
+	} else if ( $date < $date 2 ) {
 		// do something else
 	}
 
