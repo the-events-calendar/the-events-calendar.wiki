@@ -4,16 +4,3 @@ In this wiki we’re going to cover a set of coding guidelines that aim to make 
 Having a more readable, consistent, and organized codebase will help with many things. Most notably, it’ll make it easier and faster for our team to to plan and execute adding new features, and new contributors will be able to get up to speed more quickly. Customers will also be able to develop their own customizations more easily.
 
 Existing code may not follow these guidelines, but new code is expected to. As you are working on The Events Calendar codebase, if you see any blocks of code that don’t follow these guidelines, feel free to update and improve them to bring them in line with our style.
-
-### Table of Contents
-
-* [[Ground Rules]]  
-* [[Code Style]]  
-* [[Function and Variable Naming]]  
-* [[File And Directory Naming]]  
-* [[Git Branches]]  
-* [[Guidelines for Classes]]  
-* [[Guidelines for Global Functions]]  
-* [[Hooks vs. Constants]]  
-* [[JavaScript Coding Style]]  
-* [[How to deprecate]]
