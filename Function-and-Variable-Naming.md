@@ -26,7 +26,6 @@ Right:
 
 Classes should be namespaced with a hierarchy that is separated by double-underscores (__). The hierarchy is as such: Tribe/Plugin_Abbreviation/Class_Name. In the class name, that translates to:
 
-	// note class name segments should be separated with underscores, not camel-cased, per WP PHP Coding Standards. 
 	class Tribe__Events__Date_Utilities {
 		// define some things
 	}
