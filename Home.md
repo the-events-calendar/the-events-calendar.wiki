@@ -4,7 +4,7 @@ Having a more readable, consistent, and organized codebase will help with many t
 
 Existing code may not follow these guidelines, but new code is expected to. As you are working on The Events Calendar codebase, if you see any blocks of code that don’t follow these guidelines, feel free to update and improve them to bring them in line with our style.
 
-Table of Contents:
+### Table of Contents
 
 * [[Ground Rules]]  
     * [[Rule 1: Make sure your code is written in such a way that another developer could look at it and know what it does without much effort.]]  
