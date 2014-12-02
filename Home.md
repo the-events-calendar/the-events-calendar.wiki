@@ -1,3 +1,4 @@
+## The Events Calendar Coding Guidelines
 In this wiki we’re going to cover a set of coding guidelines that aim to make Modern Tribe’s plugin code more efficient, easier to read and understand, and more organized.
 
 Having a more readable, consistent, and organized codebase will help with many things. Most notably, it’ll make it easier and faster for our team to to plan and execute adding new features, and new contributors will be able to get up to speed more quickly. Customers will also be able to develop their own customizations more easily.
