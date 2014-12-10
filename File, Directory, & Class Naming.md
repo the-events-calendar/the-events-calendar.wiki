@@ -18,3 +18,11 @@ It’ll be rare that new directories will need to be created, but please adhere 
 				template-tags/			← files containing template tags
 			vendor/						← 3rd party libraries should be added here
 
+
+### Class Naming
+Classes should be named with the Modern Tribe namespace, the plugin namespace, and then the classname. Those three parts should be separated by double underscores (which will translate to directory slashes in the autoloader). Since we're using double underscores as namespace separators, you can (and should) use single underscores in the class names. 
+
+The final result should look like this:
+
+`class Tribe__Events__Date_Utilities {} `
+is in Tribe/Events/Date_Utilities.php
