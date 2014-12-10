@@ -20,7 +20,7 @@ It’ll be rare that new directories will need to be created, but please adhere 
 
 
 ### Class Naming
-Classes should be named with the Modern Tribe namespace, the plugin namespace, and then the classname. Those three parts should be separated by double underscores (which will translate to directory slashes in the autoloader). Since we're using double underscores as namespace separators, you can (and should) use single underscores in the class names. 
+Classes should be named with the Modern Tribe namespace ("Tribe"), the plugin namespace ("Events"), and then the classname. Those three parts should be separated by double underscores (which will translate to directory slashes in the autoloader). Since we're using double underscores as namespace separators, you can (and should) use single underscores in the class names. 
 
 The final result should look like this:
 
