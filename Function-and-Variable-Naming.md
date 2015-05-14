@@ -38,6 +38,6 @@ Wrong (not namespaced, uses underscores):
 
 	<input type="text" class="text_field">
 
-Right (prefixed with `tribe_`, uses dashes):
+Right (prefixed with `tribe-`, uses dashes):
 
 	<input type="text" class="tribe-text-field">
