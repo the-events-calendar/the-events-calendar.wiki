@@ -20,7 +20,7 @@ Once a reviewer has approved a pull request, they should leave a comment on the 
 | Label | Description | Who |
 | ----- | ----------- | --- |
 | `code review` | The PR is awaiting code review. | Added by the pull request submitter. Removed by code reviewer. |
-| `qa` | The code was approved and now is ready to be QA’d | Added by the code reviewer. Removed when `merge` label is added or if fails QA. |
+| `in-qa` | The code was approved and now is ready to be QA’d | Added by the code reviewer. Removed when `merge` label is added or if fails QA. |
 | `merge` | Work on the ticket has been reviewed and tested.  Go ahead and merge! | Added by the person who did the QA. |
 | `question` | The PR has a question that needs lovin'. Work is blocked until the question has been answered. | Typically assigned to the person that can answer the question. Typically removed by the person who answers the question. |
 | `hold` | Don't move forward with the next status. See comments for details. | Typically added by a PM or lead dev. Confirm with Matt, Rob, or Zach before removing. |
