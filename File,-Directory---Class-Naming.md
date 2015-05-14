@@ -17,13 +17,13 @@ plugin-directory/
       Plugin_Namespace/ ← all PHP classes specific to this plugin
     admin-views/        ← plugin dashboard view files
     deprecated/         ← deprecated logic goes here
+    functions/          ← files containing global functions for public use
+      template-tags/    ← files containing template tags
     resources/          ← any static assets, including js, css, and images
       css/              ← compiled CSS goes here
       images/           ← images and icons
       js/               ← javascript goes here
       scss/             ← SCSS goes here
-    functions/          ← files containing global functions for public use
-      template-tags/    ← files containing template tags
     views/              ← plugin view files
   tests/                ← unit tests go here
   vendor/               ← 3rd party libraries should be added here
