@@ -8,16 +8,26 @@ It should also be rare that you need to create a new file. Note that file naming
 ### Directory Naming
 It’ll be rare that new directories will need to be created, but please adhere to the following structure:
 
-	plugin-directory/
-		src/							← all new code will go in here
-			Tribe/						← all the Modern Tribe php classes
-				Plugin_Namespace/		← all php classes specific to this plugin
-			resources/					← any static assets, including js, css, and images
-			templates/					← plugin view files
-			functions/					← files containing global functions for public use
-				template-tags/			← files containing template tags
-			vendor/						← 3rd party libraries should be added here
-
+```
+plugin-directory/
+  dev/                  ← build scripts (e.g. Gruntfiles, package.json, etc)
+  lang/                 ← translations go here
+  src/                  ← all new code will go in here
+    Tribe/              ← all the Modern Tribe php classes
+      Plugin_Namespace/ ← all PHP classes specific to this plugin
+    admin-views/        ← plugin dashboard view files
+    deprecated/         ← deprecated logic goes here
+    resources/          ← any static assets, including js, css, and images
+      css/              ← compiled CSS goes here
+      images/           ← images and icons
+      js/               ← javascript goes here
+      scss/             ← SCSS goes here
+    functions/          ← files containing global functions for public use
+      template-tags/    ← files containing template tags
+    views/              ← plugin view files
+  tests/                ← unit tests go here
+  vendor/               ← 3rd party libraries should be added here
+```
 
 ### Class Naming
 Classes should be named with the Modern Tribe namespace ("Tribe"), the plugin namespace ("Events"), and then the classname. Those three parts should be separated by double underscores (which will translate to directory slashes in the autoloader). Since we're using double underscores as namespace separators, you can (and should) use single underscores in the class names. 
