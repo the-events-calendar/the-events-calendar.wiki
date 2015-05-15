@@ -4,7 +4,7 @@
 
 Code reviews must be done by a core product engineer. (Barry, Gustavo, Jessica,  Matt, Peter, or Zach)
 
-When an engineer has code ready for merging, they should create a pull request that includes a link back to the ticket in Central.  If the request is coming from a 3rd party contributor, a Modern Tribe representative should create a ticket in Central to track this change and add a link in a comment on the pull request.  In Central, a reciprocal link should be added to link back to any pull requests associated with the ticket and the ticket status should be set to “Pending Code Review”.
+When an engineer has code ready for merging, they should create a pull request that includes a link back to the ticket in Modern Tribe's Internal Central Tickets ("Central").  If the request is coming from a 3rd party contributor, a Modern Tribe representative should create a ticket in Central to track this change and add a link in a comment on the pull request.  In Central, a reciprocal link should be added to link back to any pull requests associated with the ticket and the ticket status should be set to “Pending Code Review”.
 
 Reviewers should consider the following:
 * does this code meet [our standards](https://github.com/moderntribe/the-events-calendar/wiki/Code-Style)?
