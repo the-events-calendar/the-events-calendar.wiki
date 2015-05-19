@@ -38,6 +38,8 @@ Plugin slugs of note:
 * Events Facebook: `events-facebook`
 * etc.
 
+__NOTE:__ There should be some debate on what the TEC slug should be. Some other options that have been proposed: `events-core`, `the-events-calender`, `events`, and `core`. I'm guessing there'll be more.
+
 #### `tribe`
 
 This is the piece of the namespace that should be present everywhere. It separates our events from those of other plugins.
