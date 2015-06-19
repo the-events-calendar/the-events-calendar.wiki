@@ -16,7 +16,7 @@ Namespaced custom events should use the following convention:
 
 #### `[event name]`
 
-The `[event name]` should be something that indicates the action that is occurring. If saving a ticket, an event name of `save_ticket` would be appropriate - `fry_bacon` would not.
+The `[event name]` should be something that indicates the action that is occurring. If saving a ticket, an event name of `save-ticket` would be appropriate - `fry-bacon` would not.
 
 
 #### `[plugin slug]`
@@ -24,9 +24,9 @@ The `[event name]` should be something that indicates the action that is occurri
 Replace `[plugin slug]` with the appropriate plugin slug.  Examples:
 
 ```
-$( document ).trigger( 'save_ticket.tec.tribe' );
-$( document ).on( 'save_event.events-community.tribe', function() {} );
-$( document ).off( 'fetch_events.events-pro.tribe' );
+$( document ).trigger( 'save-ticket.tec.tribe' );
+$( document ).on( 'save-event.events-community.tribe', function() {} );
+$( document ).off( 'fetch-events.events-pro.tribe' );
 ```
 
 Plugin slugs of note:
