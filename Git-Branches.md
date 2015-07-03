@@ -4,7 +4,7 @@ The `master` branch contains the public, currently released version of the plugi
 _**NOTE:** if you need to test something against the currently released version of the plugin, a simple way to switch to that version is by checking out the master branch. Just be sure to switch back to your working branch before you make any commits!_
 
 ### Release Branches
-While working on a release, most code should be developed in the corresponding release branch. This should be considered the primary working branch during every release cycle. We always set the current working release branch as the default branch in GitHub, though it is often the highest numerical `release/xxx` branch.
+While working on a release, most code should be developed in the corresponding release branch. This should be considered the primary working branch during every release cycle. We always set the current working release branch as the default branch in GitHub. (Typically this the highest numerical `release/xxx` branch)
 
 ### Other Branches
 _**NOTE:** The following instructions are for internal use only, if you're sending a pull request, it'll already be in its own branch._  
