@@ -1,6 +1,6 @@
 ## NOTE: This document is a draft proposal as of 5/14/2015
 
-**All code that is intended to be merged to `develop`, `master`, or a `release` branch must first undergo code review.**
+**All code that is intended to be merged to a `release` branch must first undergo code review. (Merges into master should only happen during release and should be coordinated through Central)**
 
 Code reviews must be done by a core product engineer. (Barry, Gustavo, Jessica,  Matt, Peter, or Zach)
 
