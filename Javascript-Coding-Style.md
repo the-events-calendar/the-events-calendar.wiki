@@ -15,3 +15,10 @@ _**NOTE:** Watch for implicit globals when declaring your variables. This is a v
 Utility functions, state, tests and options for the main plugins should be stored in `tribe-events.js` and `tribe-events-pro.js`. 
 
 If functions or portions of functionality move between plugins, make sure all associated js code moves to that new area with them.
+
+## Naming conventions
+
+### Variables
+
+* Variables should use snake case (i.e. `i_like_bacon`)
+* Variables that are jQuery objects should be prefixed with a `$` (i.e. `$body`)
